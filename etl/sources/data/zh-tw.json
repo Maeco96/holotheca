@@ -26991,5 +26991,952 @@
 "name": "沐淨",
 "number": "233",
 "set": "M-P"
+},
+"20128": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20128/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020128.png",
+"stage": "基礎",
+"name": "喇叭芽",
+"set": "m7f",
+"number": "001",
+"total": "078"
+},
+"20129": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20129/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020129.png",
+"stage": "1階進化",
+"name": "口呆花",
+"set": "m7f",
+"number": "002",
+"total": "078"
+},
+"20130": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20130/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020130.png",
+"stage": "2階進化",
+"name": "大食花",
+"set": "m7f",
+"number": "003",
+"total": "078"
+},
+"20131": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20131/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020131.png",
+"stage": "基礎",
+"name": "蜻蜻蜓",
+"set": "m7f",
+"number": "004",
+"total": "078"
+},
+"20132": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20132/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020132.png",
+"stage": "1階進化",
+"name": "遠古巨蜓",
+"set": "m7f",
+"number": "005",
+"total": "078"
+},
+"20133": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20133/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020133.png",
+"stage": "基礎",
+"name": "木守宮",
+"set": "m7f",
+"number": "006",
+"total": "078"
+},
+"20134": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20134/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020134.png",
+"stage": "1階進化",
+"name": "森林蜥蜴",
+"set": "m7f",
+"number": "007",
+"total": "078"
+},
+"20135": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20135/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020135.png",
+"stage": "2階進化",
+"name": "蜥蜴王ex",
+"set": "m7f",
+"number": "008",
+"total": "078"
+},
+"20136": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20136/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020136.png",
+"stage": "基礎",
+"name": "蓋蓋蟲",
+"set": "m7f",
+"number": "009",
+"total": "078"
+},
+"20137": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20137/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020137.png",
+"stage": "基礎",
+"name": "小嘴蝸",
+"set": "m7f",
+"number": "010",
+"total": "078"
+},
+"20138": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20138/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020138.png",
+"stage": "1階進化",
+"name": "敏捷蟲",
+"set": "m7f",
+"number": "011",
+"total": "078"
+},
+"20139": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20139/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020139.png",
+"stage": "基礎",
+"name": "六尾",
+"set": "m7f",
+"number": "012",
+"total": "078"
+},
+"20140": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20140/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020140.png",
+"stage": "1階進化",
+"name": "九尾",
+"set": "m7f",
+"number": "013",
+"total": "078"
+},
+"20141": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20141/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020141.png",
+"stage": "基礎",
+"name": "傑尼龜",
+"set": "m7f",
+"number": "014",
+"total": "078"
+},
+"20142": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20142/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020142.png",
+"stage": "1階進化",
+"name": "卡咪龜",
+"set": "m7f",
+"number": "015",
+"total": "078"
+},
+"20143": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20143/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020143.png",
+"stage": "2階進化",
+"name": "水箭龜",
+"set": "m7f",
+"number": "016",
+"total": "078"
+},
+"20144": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20144/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020144.png",
+"stage": "基礎",
+"name": "烏波",
+"set": "m7f",
+"number": "017",
+"total": "078"
+},
+"20145": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20145/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020145.png",
+"stage": "1階進化",
+"name": "沼王",
+"set": "m7f",
+"number": "018",
+"total": "078"
+},
+"20146": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20146/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020146.png",
+"stage": "基礎",
+"name": "泳圈鼬",
+"set": "m7f",
+"number": "019",
+"total": "078"
+},
+"20147": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20147/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020147.png",
+"stage": "1階進化",
+"name": "浮潛鼬ex",
+"set": "m7f",
+"number": "020",
+"total": "078"
+},
+"20148": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20148/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020148.png",
+"stage": "基礎",
+"name": "幾何雪花",
+"set": "m7f",
+"number": "021",
+"total": "078"
+},
+"20149": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20149/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020149.png",
+"stage": "基礎",
+"name": "花舞鳥",
+"set": "m7f",
+"number": "022",
+"total": "078"
+},
+"20150": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20150/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020150.png",
+"stage": "基礎",
+"name": "布撥",
+"set": "m7f",
+"number": "023",
+"total": "078"
+},
+"20151": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20151/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020151.png",
+"stage": "1階進化",
+"name": "布土撥",
+"set": "m7f",
+"number": "024",
+"total": "078"
+},
+"20152": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20152/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020152.png",
+"stage": "2階進化",
+"name": "巴布土撥",
+"set": "m7f",
+"number": "025",
+"total": "078"
+},
+"20153": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20153/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020153.png",
+"stage": "基礎",
+"name": "天然雀",
+"set": "m7f",
+"number": "026",
+"total": "078"
+},
+"20154": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20154/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020154.png",
+"stage": "1階進化",
+"name": "天然鳥",
+"set": "m7f",
+"number": "027",
+"total": "078"
+},
+"20155": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20155/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020155.png",
+"stage": "基礎",
+"name": "瑪沙那",
+"set": "m7f",
+"number": "028",
+"total": "078"
+},
+"20156": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20156/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020156.png",
+"stage": "1階進化",
+"name": "恰雷姆",
+"set": "m7f",
+"number": "029",
+"total": "078"
+},
+"20157": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20157/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020157.png",
+"stage": "基礎",
+"name": "超級阿勃梭魯Zex",
+"set": "m7f",
+"number": "030",
+"total": "078"
+},
+"20158": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20158/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020158.png",
+"stage": "基礎",
+"name": "象徵鳥ex",
+"set": "m7f",
+"number": "031",
+"total": "078"
+},
+"20159": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20159/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020159.png",
+"stage": "基礎",
+"name": "美洛耶塔",
+"set": "m7f",
+"number": "032",
+"total": "078"
+},
+"20160": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20160/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020160.png",
+"stage": "基礎",
+"name": "智揮猩",
+"set": "m7f",
+"number": "033",
+"total": "078"
+},
+"20161": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20161/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020161.png",
+"stage": "基礎",
+"name": "迷布莉姆",
+"set": "m7f",
+"number": "034",
+"total": "078"
+},
+"20162": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20162/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020162.png",
+"stage": "1階進化",
+"name": "提布莉姆",
+"set": "m7f",
+"number": "035",
+"total": "078"
+},
+"20163": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20163/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020163.png",
+"stage": "2階進化",
+"name": "布莉姆溫",
+"set": "m7f",
+"number": "036",
+"total": "078"
+},
+"20164": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20164/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020164.png",
+"stage": "基礎",
+"name": "腕力",
+"set": "m7f",
+"number": "037",
+"total": "078"
+},
+"20165": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20165/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020165.png",
+"stage": "1階進化",
+"name": "豪力",
+"set": "m7f",
+"number": "038",
+"total": "078"
+},
+"20166": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20166/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020166.png",
+"stage": "2階進化",
+"name": "怪力",
+"set": "m7f",
+"number": "039",
+"total": "078"
+},
+"20167": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20167/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020167.png",
+"stage": "基礎",
+"name": "戰舞郎",
+"set": "m7f",
+"number": "040",
+"total": "078"
+},
+"20168": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20168/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020168.png",
+"stage": "基礎",
+"name": "大顎蟻",
+"set": "m7f",
+"number": "041",
+"total": "078"
+},
+"20169": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20169/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020169.png",
+"stage": "基礎",
+"name": "泥泥鰍",
+"set": "m7f",
+"number": "042",
+"total": "078"
+},
+"20170": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20170/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020170.png",
+"stage": "1階進化",
+"name": "鯰魚王",
+"set": "m7f",
+"number": "043",
+"total": "078"
+},
+"20171": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20171/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020171.png",
+"stage": "基礎",
+"name": "利歐路",
+"set": "m7f",
+"number": "044",
+"total": "078"
+},
+"20172": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20172/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020172.png",
+"stage": "基礎",
+"name": "投摔鬼",
+"set": "m7f",
+"number": "045",
+"total": "078"
+},
+"20173": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20173/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020173.png",
+"stage": "基礎",
+"name": "摔角鷹人",
+"set": "m7f",
+"number": "046",
+"total": "078"
+},
+"20174": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20174/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020174.png",
+"stage": "基礎",
+"name": "列陣兵",
+"set": "m7f",
+"number": "047",
+"total": "078"
+},
+"20175": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20175/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020175.png",
+"stage": "基礎",
+"name": "熊徒弟",
+"set": "m7f",
+"number": "048",
+"total": "078"
+},
+"20176": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20176/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020176.png",
+"stage": "1階進化",
+"name": "一擊武道熊師",
+"set": "m7f",
+"number": "049",
+"total": "078"
+},
+"20177": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20177/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020177.png",
+"stage": "1階進化",
+"name": "連擊武道熊師",
+"set": "m7f",
+"number": "050",
+"total": "078"
+},
+"20178": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20178/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020178.png",
+"stage": "基礎",
+"name": "好啦魷",
+"set": "m7f",
+"number": "051",
+"total": "078"
+},
+"20179": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20179/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020179.png",
+"stage": "1階進化",
+"name": "烏賊王",
+"set": "m7f",
+"number": "052",
+"total": "078"
+},
+"20180": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20180/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020180.png",
+"stage": "基礎",
+"name": "晶光芽",
+"set": "m7f",
+"number": "053",
+"total": "078"
+},
+"20181": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20181/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020181.png",
+"stage": "1階進化",
+"name": "超級晶光花ex",
+"set": "m7f",
+"number": "054",
+"total": "078"
+},
+"20182": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20182/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020182.png",
+"stage": "基礎",
+"name": "古鼎鹿",
+"set": "m7f",
+"number": "055",
+"total": "078"
+},
+"20183": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20183/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020183.png",
+"stage": "基礎",
+"name": "大嘴娃",
+"set": "m7f",
+"number": "056",
+"total": "078"
+},
+"20184": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20184/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020184.png",
+"stage": "1階進化",
+"name": "超級路卡利歐Zex",
+"set": "m7f",
+"number": "057",
+"total": "078"
+},
+"20185": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20185/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020185.png",
+"stage": "1階進化",
+"name": "騎士蝸牛",
+"set": "m7f",
+"number": "058",
+"total": "078"
+},
+"20186": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20186/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020186.png",
+"stage": "基礎",
+"name": "托戈德瑪爾ex",
+"set": "m7f",
+"number": "059",
+"total": "078"
+},
+"20187": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20187/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020187.png",
+"stage": "基礎",
+"name": "噗隆隆",
+"set": "m7f",
+"number": "060",
+"total": "078"
+},
+"20188": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20188/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020188.png",
+"stage": "1階進化",
+"name": "普隆隆姆",
+"set": "m7f",
+"number": "061",
+"total": "078"
+},
+"20189": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20189/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020189.png",
+"stage": "基礎",
+"name": "拖拖蚓",
+"set": "m7f",
+"number": "062",
+"total": "078"
+},
+"20190": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20190/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020190.png",
+"stage": "1階進化",
+"name": "超音波幼蟲",
+"set": "m7f",
+"number": "063",
+"total": "078"
+},
+"20191": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20191/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020191.png",
+"stage": "2階進化",
+"name": "沙漠蜻蜓",
+"set": "m7f",
+"number": "064",
+"total": "078"
+},
+"20192": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20192/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020192.png",
+"stage": "基礎",
+"name": "圓陸鯊",
+"set": "m7f",
+"number": "065",
+"total": "078"
+},
+"20193": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20193/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020193.png",
+"stage": "1階進化",
+"name": "尖牙陸鯊",
+"set": "m7f",
+"number": "066",
+"total": "078"
+},
+"20194": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20194/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020194.png",
+"stage": "2階進化",
+"name": "超級烈咬陸鯊Zex",
+"set": "m7f",
+"number": "067",
+"total": "078"
+},
+"20195": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20195/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020195.png",
+"stage": "基礎",
+"name": "老翁龍",
+"set": "m7f",
+"number": "068",
+"total": "078"
+},
+"20196": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20196/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020196.png",
+"stage": "基礎",
+"name": "喵喵",
+"set": "m7f",
+"number": "069",
+"total": "078"
+},
+"20197": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20197/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020197.png",
+"stage": "1階進化",
+"name": "貓老大",
+"set": "m7f",
+"number": "070",
+"total": "078"
+},
+"20198": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20198/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020198.png",
+"stage": "基礎",
+"name": "變隱龍",
+"set": "m7f",
+"number": "071",
+"total": "078"
+},
+"20199": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20199/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020199.png",
+"stage": "基礎",
+"name": "小卡比獸",
+"set": "m7f",
+"number": "072",
+"total": "078"
+},
+"20200": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20200/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020200.png",
+"stage": "基礎",
+"name": "雷吉奇卡斯",
+"set": "m7f",
+"number": "073",
+"total": "078"
+},
+"20201": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20201/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020201.png",
+"name": "牽絆披帶",
+"set": "m7f",
+"number": "074",
+"total": "078"
+},
+"20202": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20202/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020202.png",
+"name": "可爾妮的全力",
+"set": "m7f",
+"number": "075",
+"total": "078"
+},
+"20203": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20203/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020203.png",
+"name": "吉憲的熱血",
+"set": "m7f",
+"number": "076",
+"total": "078"
+},
+"20204": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20204/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020204.png",
+"name": "記者",
+"set": "m7f",
+"number": "077",
+"total": "078"
+},
+"20205": {
+"expansion": "M7",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20205/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020205.png",
+"name": "戰鬥體育場",
+"set": "m7f",
+"number": "078",
+"total": "078"
+},
+"20206": {
+"expansion": "M6a",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20206/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020206.png",
+"stage": "2階進化",
+"name": "杖尾鱗甲龍",
+"number": "119",
+"total": "103",
+"set": "M6a"
+},
+"20207": {
+"expansion": "M6a",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20207/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020207.png",
+"stage": "基礎",
+"name": "超夢ex",
+"number": "128",
+"total": "103",
+"set": "M6a"
+},
+"20208": {
+"expansion": "M6a",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20208/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020208.png",
+"stage": "基礎",
+"name": "夢幻ex",
+"number": "129",
+"total": "103",
+"set": "M6a"
+},
+"20209": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20209/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020209.png",
+"stage": "基礎",
+"name": "喇叭芽",
+"number": "234",
+"set": "M-P"
+},
+"20210": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20210/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020210.png",
+"stage": "基礎",
+"name": "木守宮",
+"number": "235",
+"set": "M-P"
+},
+"20211": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20211/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020211.png",
+"stage": "1階進化",
+"name": "森林蜥蜴",
+"number": "236",
+"set": "M-P"
+},
+"20212": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20212/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020212.png",
+"stage": "基礎",
+"name": "利歐路",
+"number": "237",
+"set": "M-P"
+},
+"20213": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20213/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020213.png",
+"stage": "基礎",
+"name": "大嘴娃",
+"number": "238",
+"set": "M-P"
+},
+"20214": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20214/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020214.png",
+"stage": "基礎",
+"name": "噗隆隆",
+"number": "239",
+"set": "M-P"
+},
+"20215": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20215/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020215.png",
+"stage": "基礎",
+"name": "圓陸鯊",
+"number": "240",
+"set": "M-P"
+},
+"20216": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20216/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020216.png",
+"stage": "1階進化",
+"name": "尖牙陸鯊",
+"number": "241",
+"set": "M-P"
+},
+"20217": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20217/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020217.png",
+"stage": "基礎",
+"name": "老翁龍",
+"number": "242",
+"set": "M-P"
+},
+"20218": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20218/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020218.png",
+"stage": "2階進化",
+"name": "水箭龜",
+"number": "243",
+"set": "M-P"
+},
+"20219": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20219/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020219.png",
+"stage": "2階進化",
+"name": "怪力",
+"number": "244",
+"set": "M-P"
+},
+"20220": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20220/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020220.png",
+"stage": "1階進化",
+"name": "超級路卡利歐Zex",
+"number": "245",
+"set": "M-P"
+},
+"20221": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20221/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020221.png",
+"name": "基本【水】能量",
+"number": "246",
+"set": "M-P"
+},
+"20222": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20222/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020222.png",
+"name": "基本【鬥】能量",
+"number": "247",
+"set": "M-P"
+},
+"20223": {
+"expansion": "M-P",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20223/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020223.png",
+"name": "基本【鋼】能量",
+"number": "248",
+"set": "M-P"
+},
+"20224": {
+"expansion": "M6a",
+"url": "https://asia.pokemon-card.com/tw/card-search/detail/20224/",
+"image": "https://asia.pokemon-card.com/tw/card-img/tw00020224.png",
+"stage": "2階進化",
+"name": "耿鬼ex",
+"number": "131",
+"total": "103",
+"set": "M6a"
 }
 }
