@@ -1,6 +1,6 @@
 # Visual index probe
 
-Index: 30943 cards (dinov2s-int8.onnx, built 2026-12-01T23:15:28Z); 19879 cards without an image. Photos: 14.
+Index: 30943 cards (dinov2s-int8.onnx, built 2026-12-08T16:04:07Z); 19879 cards without an image. Photos: 14.
 
 Similarity (cosine, int8) of the right card and of the best wrong card, cut "find":
 
