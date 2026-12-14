@@ -654,6 +654,276 @@
 "number": "88",
 "name": "가이"
 },
+"MP000000082": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000082",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_089.webp",
+"set": "M-P",
+"number": "89",
+"name": "메가엘레이드 ex",
+"hp": 350
+},
+"MP000000083": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000083",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_097.webp",
+"set": "M-P",
+"number": "097",
+"name": "개굴닌자 ex",
+"hp": 300
+},
+"MP000000084": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000084",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_098.webp",
+"set": "M-P",
+"number": "098",
+"name": "님피아 ex",
+"hp": 270
+},
+"MP000000085": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000085",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_058.webp",
+"set": "M-P",
+"number": "058",
+"name": "이상해씨",
+"hp": 80
+},
+"MP000000086": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000086",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_059.webp",
+"set": "M-P",
+"number": "059",
+"name": "파이리",
+"hp": 80
+},
+"MP000000087": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000087",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_060.webp",
+"set": "M-P",
+"number": "060",
+"name": "꼬부기",
+"hp": 80
+},
+"MP000000088": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000088",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_061.webp",
+"set": "M-P",
+"number": "061",
+"name": "치코리타",
+"hp": 70
+},
+"MP000000089": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000089",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_062.webp",
+"set": "M-P",
+"number": "062",
+"name": "브케인",
+"hp": 70
+},
+"MP000000090": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000090",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_063.webp",
+"set": "M-P",
+"number": "063",
+"name": "리아코",
+"hp": 80
+},
+"MP000000091": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000091",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_064.webp",
+"set": "M-P",
+"number": "064",
+"name": "나무지기",
+"hp": 70
+},
+"MP000000092": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000092",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_065.webp",
+"set": "M-P",
+"number": "065",
+"name": "아차모",
+"hp": 60
+},
+"MP000000093": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000093",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_066.webp",
+"set": "M-P",
+"number": "066",
+"name": "물짱이",
+"hp": 70
+},
+"MP000000094": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000094",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_067.webp",
+"set": "M-P",
+"number": "067",
+"name": "모부기",
+"hp": 90
+},
+"MP000000095": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000095",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_068.webp",
+"set": "M-P",
+"number": "068",
+"name": "불꽃숭이",
+"hp": 60
+},
+"MP000000096": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000096",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_069.webp",
+"set": "M-P",
+"number": "069",
+"name": "팽도리",
+"hp": 70
+},
+"MP000000097": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000097",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_070.webp",
+"set": "M-P",
+"number": "070",
+"name": "주리비얀",
+"hp": 60
+},
+"MP000000098": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000098",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_071.webp",
+"set": "M-P",
+"number": "071",
+"name": "뚜꾸리",
+"hp": 80
+},
+"MP000000099": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000099",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_072.webp",
+"set": "M-P",
+"number": "072",
+"name": "수댕이",
+"hp": 70
+},
+"MP000000100": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000100",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_073.webp",
+"set": "M-P",
+"number": "073",
+"name": "도치마론",
+"hp": 70
+},
+"MP000000101": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000101",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_074.webp",
+"set": "M-P",
+"number": "074",
+"name": "푸호꼬",
+"hp": 70
+},
+"MP000000102": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000102",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_075.webp",
+"set": "M-P",
+"number": "075",
+"name": "개구마르",
+"hp": 70
+},
+"MP000000103": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000103",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_076.webp",
+"set": "M-P",
+"number": "076",
+"name": "나몰빼미",
+"hp": 70
+},
+"MP000000104": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000104",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_077.webp",
+"set": "M-P",
+"number": "077",
+"name": "냐오불",
+"hp": 70
+},
+"MP000000105": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000105",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_078.webp",
+"set": "M-P",
+"number": "078",
+"name": "누리공",
+"hp": 70
+},
+"MP000000106": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000106",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_079.webp",
+"set": "M-P",
+"number": "079",
+"name": "흥나숭",
+"hp": 70
+},
+"MP000000107": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000107",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_080.webp",
+"set": "M-P",
+"number": "080",
+"name": "염버니",
+"hp": 70
+},
+"MP000000108": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000108",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_081.webp",
+"set": "M-P",
+"number": "081",
+"name": "울머기",
+"hp": 70
+},
+"MP000000109": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000109",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_082.webp",
+"set": "M-P",
+"number": "082",
+"name": "나오하",
+"hp": 70
+},
+"MP000000110": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000110",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_083.webp",
+"set": "M-P",
+"number": "083",
+"name": "뜨아거",
+"hp": 90
+},
+"MP000000111": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/MP000000111",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M-P/M-P_084.webp",
+"set": "M-P",
+"number": "084",
+"name": "꾸왁스",
+"hp": 70
+},
 "MP002026001": {
 "kind": 3,
 "url": "https://pokemoncard.co.kr/cards/detail/MP002026001",
@@ -109932,6 +110202,546 @@
 "image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MEM/MEM_GRA.webp",
 "set": "MEM",
 "name": "기본 풀 에너지"
+},
+"BS2026009026": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009026",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_007.webp",
+"set": "MF",
+"number": "007",
+"total": "040",
+"name": "제라오라",
+"hp": 110
+},
+"BS2026009027": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009027",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_008.webp",
+"set": "MF",
+"number": "008",
+"total": "040",
+"name": "일레즌",
+"hp": 70
+},
+"BS2026009028": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009028",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_009.webp",
+"set": "MF",
+"number": "009",
+"total": "040",
+"name": "스트린더",
+"hp": 130
+},
+"BS2026009029": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009029",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_010.webp",
+"set": "MF",
+"number": "010",
+"total": "040",
+"name": "뮤츠",
+"hp": 130
+},
+"BS2026009030": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009030",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_011.webp",
+"set": "MF",
+"number": "011",
+"total": "040",
+"name": "뮤",
+"hp": 60
+},
+"BS2026009031": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009031",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_012.webp",
+"set": "MF",
+"number": "012",
+"total": "040",
+"name": "마릴",
+"hp": 70
+},
+"BS2026009032": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009032",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_013.webp",
+"set": "MF",
+"number": "013",
+"total": "040",
+"name": "마릴리",
+"hp": 130
+},
+"BS2026009033": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009033",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_014.webp",
+"set": "MF",
+"number": "014",
+"total": "040",
+"name": "에브이 ex",
+"hp": 260
+},
+"BS2026009034": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009034",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_015.webp",
+"set": "MF",
+"number": "015",
+"total": "040",
+"name": "크레세리아",
+"hp": 120
+},
+"BS2026009035": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009035",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_016.webp",
+"set": "MF",
+"number": "016",
+"total": "040",
+"name": "큐아링",
+"hp": 70
+},
+"BS2026009036": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009036",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_017.webp",
+"set": "MF",
+"number": "017",
+"total": "040",
+"name": "블래키 ex",
+"hp": 270
+},
+"BS2026009037": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009037",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_018.webp",
+"set": "MF",
+"number": "018",
+"total": "040",
+"name": "니로우",
+"hp": 80
+},
+"BS2026009038": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009038",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_019.webp",
+"set": "MF",
+"number": "019",
+"total": "040",
+"name": "조로아",
+"hp": 70
+},
+"BS2026009039": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009039",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_020.webp",
+"set": "MF",
+"number": "020",
+"total": "040",
+"name": "조로아크",
+"hp": 120
+},
+"BS2026009040": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009040",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_021.webp",
+"set": "MF",
+"number": "021",
+"total": "040",
+"name": "모노두",
+"hp": 70
+},
+"BS2026009041": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009041",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_022.webp",
+"set": "MF",
+"number": "022",
+"total": "040",
+"name": "디헤드",
+"hp": 100
+},
+"BS2026009042": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009042",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_023.webp",
+"set": "MF",
+"number": "023",
+"total": "040",
+"name": "삼삼드래",
+"hp": 170
+},
+"BS2026009043": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009043",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_024.webp",
+"set": "MF",
+"number": "024",
+"total": "040",
+"name": "캥카",
+"hp": 130
+},
+"BS2026009044": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009044",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_025.webp",
+"set": "MF",
+"number": "025",
+"total": "040",
+"name": "이브이",
+"hp": 70
+},
+"BS2026009045": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009045",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_026.webp",
+"set": "MF",
+"number": "026",
+"total": "040",
+"name": "이브이",
+"hp": 70
+},
+"BS2026009046": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009046",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_027.webp",
+"set": "MF",
+"number": "027",
+"total": "040",
+"name": "메테노",
+"hp": 90
+},
+"BS2026009047": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009047",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_028.webp",
+"set": "MF",
+"number": "028",
+"total": "040",
+"name": "상처약"
+},
+"BS2026009048": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009048",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_029.webp",
+"set": "MF",
+"number": "029",
+"total": "040",
+"name": "크래시 해머"
+},
+"BS2026009049": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009049",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_030.webp",
+"set": "MF",
+"number": "030",
+"total": "040",
+"name": "포켓몬 교체"
+},
+"BS2026009050": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009050",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_031.webp",
+"set": "MF",
+"number": "031",
+"total": "040",
+"name": "포켓몬 캐처"
+},
+"BS2026009051": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009051",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_032.webp",
+"set": "MF",
+"number": "032",
+"total": "040",
+"name": "포켓패드"
+},
+"BS2026009052": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009052",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_033.webp",
+"set": "MF",
+"number": "033",
+"total": "040",
+"name": "하이퍼볼"
+},
+"BS2026009053": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009053",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_034.webp",
+"set": "MF",
+"number": "034",
+"total": "040",
+"name": "가이"
+},
+"BS2026009054": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009054",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_035.webp",
+"set": "MF",
+"number": "035",
+"total": "040",
+"name": "릴리에의 결심"
+},
+"BS2026009055": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009055",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_036.webp",
+"set": "MF",
+"number": "036",
+"total": "040",
+"name": "보스의 지령"
+},
+"BS2026009056": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009056",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_037.webp",
+"set": "MF",
+"number": "037",
+"total": "040",
+"name": "아이리스의 투지"
+},
+"BS2026009057": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009057",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_038.webp",
+"set": "MF",
+"number": "038",
+"total": "040",
+"name": "웅의 스카우트"
+},
+"BS2026009058": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009058",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_039.webp",
+"set": "MF",
+"number": "039",
+"total": "040",
+"name": "웨이트리스"
+},
+"BS2026009059": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009059",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_040.webp",
+"set": "MF",
+"number": "040",
+"total": "040",
+"name": "저지맨"
+},
+"BS2026009060": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009060",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_041.webp",
+"set": "MF",
+"number": "041",
+"total": "040",
+"name": "비크티니",
+"hp": 80
+},
+"BS2026009061": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009061",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_042.webp",
+"set": "MF",
+"number": "042",
+"total": "040",
+"name": "제라오라",
+"hp": 110
+},
+"BS2026009062": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009062",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_043.webp",
+"set": "MF",
+"number": "043",
+"total": "040",
+"name": "에브이 ex",
+"hp": 260
+},
+"BS2026009063": {
+"kind": 1,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009063",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_044.webp",
+"set": "MF",
+"number": "044",
+"total": "040",
+"name": "블래키 ex",
+"hp": 270
+},
+"BS2026009064": {
+"kind": 3,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009064",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_GRA.webp",
+"set": "MF",
+"name": "기본 풀 에너지"
+},
+"BS2026009065": {
+"kind": 3,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009065",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_FIR.webp",
+"set": "MF",
+"name": "기본 불꽃 에너지"
+},
+"BS2026009066": {
+"kind": 3,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009066",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_LIG.webp",
+"set": "MF",
+"name": "기본 번개 에너지"
+},
+"BS2026009067": {
+"kind": 3,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009067",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_PSY.webp",
+"set": "MF",
+"name": "기본 초 에너지"
+},
+"BS2026009068": {
+"kind": 3,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026009068",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MF/MF_DAR.webp",
+"set": "MF",
+"name": "기본 악 에너지"
+},
+"BS2026011026": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011026",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_026.webp",
+"set": "MG",
+"number": "026",
+"total": "038",
+"name": "이상한사탕"
+},
+"BS2026011027": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011027",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_027.webp",
+"set": "MG",
+"number": "027",
+"total": "038",
+"name": "포켓기어3.0"
+},
+"BS2026011028": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011028",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_028.webp",
+"set": "MG",
+"number": "028",
+"total": "038",
+"name": "포켓몬 교체"
+},
+"BS2026011029": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011029",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_029.webp",
+"set": "MG",
+"number": "029",
+"total": "038",
+"name": "포켓패드"
+},
+"BS2026011030": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011030",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_030.webp",
+"set": "MG",
+"number": "030",
+"total": "038",
+"name": "하이퍼볼"
+},
+"BS2026011031": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011031",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_031.webp",
+"set": "MG",
+"number": "031",
+"total": "038",
+"name": "풍선"
+},
+"BS2026011032": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011032",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_032.webp",
+"set": "MG",
+"number": "032",
+"total": "038",
+"name": "가이"
+},
+"BS2026011033": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011033",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_033.webp",
+"set": "MG",
+"number": "033",
+"total": "038",
+"name": "릴리에의 결심"
+},
+"BS2026011034": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011034",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_034.webp",
+"set": "MG",
+"number": "034",
+"total": "038",
+"name": "명희의 격려"
+},
+"BS2026011035": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011035",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_035.webp",
+"set": "MG",
+"number": "035",
+"total": "038",
+"name": "보스의 지령"
+},
+"BS2026011036": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011036",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_036.webp",
+"set": "MG",
+"number": "036",
+"total": "038",
+"name": "빛나"
+},
+"BS2026011037": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011037",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_037.webp",
+"set": "MG",
+"number": "037",
+"total": "038",
+"name": "웨이트리스"
+},
+"BS2026011038": {
+"kind": 2,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011038",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_038.webp",
+"set": "MG",
+"number": "038",
+"total": "038",
+"name": "저지맨"
+},
+"BS2026011039": {
+"kind": 3,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011039",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_WAT.webp",
+"set": "MG",
+"name": "기본 물에너지"
+},
+"BS2026011040": {
+"kind": 3,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011040",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_LIG.webp",
+"set": "MG",
+"name": "기본 번개에너지"
+},
+"BS2026011041": {
+"kind": 3,
+"url": "https://pokemoncard.co.kr/cards/detail/BS2026011041",
+"image": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/MG/MG_DAR.webp",
+"set": "MG",
+"name": "기본 악에너지"
 },
 "EN2010001002": {
 "kind": 3,
