@@ -1,6 +1,6 @@
 # Visual index probe
 
-Index: 30943 cards (dinov2s-int8.onnx, built 2026-12-16T00:54:00Z); 19879 cards without an image. Photos: 14.
+Index: 30943 cards (dinov2s-int8.onnx, built 2026-12-22T12:19:05Z); 19880 cards without an image. Photos: 14.
 
 Similarity (cosine, int8) of the right card and of the best wrong card, cut "find":
 
@@ -247,15 +247,15 @@ Packed for the phone:
 | trim | full+art | 13 | base2-8 | 1 | base2-8 3.170 | lc-33 3.140 | 0.030 |
 | trim | full+art | 14 | base1-10 | 1 | base1-10 2.908 | basep-3 2.861 | 0.046 |
 | trim | full+art | 15 | basep-46 | 1 | basep-46 2.986 | ecard2-95b 2.789 | 0.197 |
-| trim | dhash full | 1 | me02-040 | 1 | me02-040 -75.000 | SV8s-082 -89.000 | 14.000 |
-| trim | dhash full | 2 | me02-088 | 1 | me02-088 -42.000 | me01-114 -61.000 | 19.000 |
+| trim | dhash full | 1 | me02-040 | 1 | me02-040 -75.000 | sv06-016 -89.000 | 14.000 |
+| trim | dhash full | 2 | me02-088 | 1 | me02-088 -42.000 | sv03.5-157 -61.000 | 19.000 |
 | trim | dhash full | 3 | me02-081 | 1 | me02-081 -78.000 | sv04.5-210 -79.000 | 1.000 |
-| trim | dhash full | 4 | me02-049 | 1 | me02-049 -84.000 | S11-087 -86.000 | 2.000 |
+| trim | dhash full | 4 | me02-049 | 1 | me02-049 -84.000 | sv04-167 -86.000 | 2.000 |
 | trim | dhash full | 5 | me02-057 | 3 | sv02-141 -77.000 | sv04.5-062 -78.000 | 1.000 |
 | trim | dhash full | 7 | me02-032 | 599 | sv04.5-203 -77.000 | sv04.5-140 -82.000 | 5.000 |
-| trim | dhash full | 9 | me02-048 | 63 | swsh7-48 -85.000 | swsh9-106 -87.000 | 2.000 |
+| trim | dhash full | 9 | me02-048 | 63 | swsh7-48 -85.000 | sv04-250 -87.000 | 2.000 |
 | trim | dhash full | 10 | me02-038 | 1 | me02-038 -75.000 | bw8-33 -79.000 | 4.000 |
-| trim | dhash full | 11 | me02-091 | 4 | me05-074 -63.000 | me05-080 -66.000 | 3.000 |
+| trim | dhash full | 11 | me02-091 | 4 | me05-074 -63.000 | me03-078 -66.000 | 3.000 |
 | trim | dhash full | 13 | base2-8 | 5040 | lc-33 -80.000 | lc-27 -87.000 | 7.000 |
 | trim | dhash full | 14 | base1-10 | 4 | xy12-51 -50.000 | base4-10 -50.000 | 0.000 |
 | trim | dhash full | 15 | basep-46 | 1 | basep-46 -59.000 | neo1-1 -76.000 | 17.000 |
@@ -263,10 +263,10 @@ Packed for the phone:
 | trim | dhash art | 2 | me02-088 | 1 | me02-088 -42.000 | bw1-102 -82.000 | 40.000 |
 | trim | dhash art | 3 | me02-081 | 1 | me02-081 -80.000 | hgss3-24 -81.000 | 1.000 |
 | trim | dhash art | 4 | me02-049 | 76 | SV10-118 -88.000 | sv04.5-147 -89.000 | 1.000 |
-| trim | dhash art | 5 | me02-057 | 33 | S5I-008 -93.000 | ecard3-124 -94.000 | 1.000 |
+| trim | dhash art | 5 | me02-057 | 33 | S5I-008 -93.000 | gym2-35 -94.000 | 1.000 |
 | trim | dhash art | 7 | me02-032 | 143 | bw1-42 -90.000 | gym2-33 -92.000 | 2.000 |
 | trim | dhash art | 9 | me02-048 | 27 | sm5-28 -86.000 | swsh4.5-12 -87.000 | 1.000 |
-| trim | dhash art | 10 | me02-038 | 3 | mep-064 -88.000 | me04-093 -88.000 | 0.000 |
+| trim | dhash art | 10 | me02-038 | 3 | me04-093 -88.000 | mep-064 -88.000 | 0.000 |
 | trim | dhash art | 11 | me02-091 | 1 | me02-091 -86.000 | SM4A-011 -88.000 | 2.000 |
 | trim | dhash art | 13 | base2-8 | 1774 | lc-33 -70.000 | base2-24 -72.000 | 2.000 |
 | trim | dhash art | 14 | base1-10 | 3 | base4-10 -61.000 | xy12-51 -69.000 | 8.000 |
